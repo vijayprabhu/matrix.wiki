@@ -1,0 +1,3 @@
+Welcome to the matrix wiki!
+
+- Pentaho Code for Data extracts from Sources (NSE, ...), and populate price data into individual Instruments 
